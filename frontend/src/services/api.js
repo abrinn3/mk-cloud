@@ -1,7 +1,7 @@
-import axios from "axios";
-
-const api = axios.create({
-  baseURL: "http://localhost:3000"
-});
-
-export default api;
+import api from "./services/api";
+// Mengambil data
+api.get("/tasks");
+// Menambahkan data
+api.post("/tasks");
+// Memperbarui data
+api.put("/tasks/1");
