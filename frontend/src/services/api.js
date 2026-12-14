@@ -1,7 +1,7 @@
-import api from "./services/api";
-// Mengambil data
-api.get("/tasks");
-// Menambahkan data
-api.post("/tasks");
-// Memperbarui data
-api.put("/tasks/1");
+import axios from "axios";
+
+const api = axios.create({
+  baseURL: "https://mk-cloud-production-5342eb5d.up.railway.app",
+});
+
+export default api;
